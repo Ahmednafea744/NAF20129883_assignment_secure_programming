@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Mobile Weather",
+    "slug": "mobile-weather-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "mobileweather",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1220"
+      }
+    }
+  }
+}
